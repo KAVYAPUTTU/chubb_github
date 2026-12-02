@@ -1,1 +1,1 @@
-Minimum balance = 3000
+Minimum balance = 4000
